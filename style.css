@@ -121,16 +121,11 @@
       white-space: nowrap;
     }
     .brand-mark {
-      inline-size: 26px;
-      block-size: 26px;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(74, 222, 128, 0.45);
-      border-radius: 7px;
-      color: var(--accent);
-      background: var(--accent-dim);
-      font-size: 13px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      inline-size: 28px;
+      block-size: 28px;
+      display: block;
+      flex: none;
+      border-radius: 50%;
     }
     .nav-links {
       display: flex;
