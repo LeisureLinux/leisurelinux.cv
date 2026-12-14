@@ -1,0 +1,32 @@
+# LeisureLinux
+
+> Independent technology partner in Shanghai, China, helping small and mid-sized businesses and security-conscious teams run self-hosted infrastructure, private AI inside their own network, enterprise DNS and mail security, and Linux hardening. Contact: contact@freelamp.com
+
+LeisureLinux (乐思 Linux) is the consulting identity of a solution provider with 30+ years in enterprise IT. Career background spans a major US e-commerce company (2005–2014), one of China's 12 joint-stock banks (2020–2026), an ASX-listed Australian home-furnishings retailer (2014–2016), a regional securities firm (2001–2005), and Shanghai Yongjie Network Technology Co., Ltd., a startup delivering WeChat-ecosystem SaaS (2017–2020, 2026–). Certifications: CISSP, ITIL v3 Expert, Six Sigma Green Belt; MBA and B.Eng. in Electronics. Fluent English, native Mandarin.
+
+## What they do
+
+- Self-hosted infrastructure: Proxmox/KVM, containers, automated backups, WireGuard, no vendor lock-in
+- Enterprise DNS and ad/malware blocking: recursive resolution, Unbound, lightweight dashboards
+- Mail systems and security: self-hosted mail with SPF, DKIM, DMARC, Rspamd, DLP, archiving
+- Private AI inside the customer's network: Ollama and vLLM inference, knowledge-base Q&A (RAG), agent workflows, data stays on-premises
+- Linux hardening and observability: SSH, Nginx, /proc defense in depth, eBPF, ITIL process
+- WeChat ecosystem SaaS for small businesses: e-commerce mini programs, POS, IoT monitoring
+
+## Pages
+
+- [中文主页](https://leisurelinux.cv/): 服务介绍、经历、能力、开源项目与联系方式
+- [English homepage](https://leisurelinux.cv/en/): solutions, experience, expertise, open source, and contact
+
+## Open source
+
+- [ebook-ssh-hardening](https://github.com/LeisureLinux/ebook-ssh-hardening): SSH defense in depth, from attack chain to six-layer defence
+- [ebook-email-hardening](https://github.com/LeisureLinux/ebook-email-hardening): mail security architecture, RFCs to SEG/Rspamd/DLP to red-team work
+- [ebook-procfs-hardening](https://github.com/LeisureLinux/ebook-procfs-hardening): Linux /proc attack and defence with eBPF observability
+- [ebook-nginx-hardening](https://github.com/LeisureLinux/ebook-nginx-hardening): reverse proxy to WAF in practice
+- [adhole](https://github.com/LeisureLinux/adhole): lightweight DNS ad and malware blocking on Unbound
+- [unbound-dashboard](https://github.com/LeisureLinux/unbound-dashboard): DNS dashboard in Go and SQLite
+
+## Contact
+
+Email contact@freelamp.com. Replies usually within two business days. Based in Shanghai; available on-site or remote.

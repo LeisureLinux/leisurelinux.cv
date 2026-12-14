@@ -3,10 +3,175 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LeisureLinux — a hands-on partner for self-hosting, private AI, and intranet security">
+  <meta name="description" content="LeisureLinux — a hands-on partner for self-hosting, private AI, and intranet security. Proxmox, Unbound, Ollama/vLLM: auditable systems that keep data on your side of the wall.">
+  <meta name="author" content="LeisureLinux">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#080b10">
   <title>LeisureLinux · Self-hosting and private AI, delivered</title>
+  <link rel="canonical" href="https://leisurelinux.cv/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://leisurelinux.cv/">
+  <link rel="alternate" hreflang="en" href="https://leisurelinux.cv/en/">
+  <link rel="alternate" hreflang="x-default" href="https://leisurelinux.cv/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="LeisureLinux">
+  <meta property="og:title" content="LeisureLinux · Self-hosting and private AI, delivered">
+  <meta property="og:description" content="Thirty years in enterprise IT. Self-hosted infrastructure, enterprise DNS, mail security, and AI that runs inside your own network.">
+  <meta property="og:url" content="https://leisurelinux.cv/en/">
+  <meta property="og:image" content="https://leisurelinux.cv/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LeisureLinux — Self-hosting · Private AI · Intranet security">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LeisureLinux · Self-hosting and private AI, delivered">
+  <meta name="twitter:description" content="Thirty years in enterprise IT. Self-hosted infrastructure, enterprise DNS, mail security, and AI that runs inside your own network.">
+  <meta name="twitter:image" content="https://leisurelinux.cv/og-en.png">
   <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://leisurelinux.cv/#website",
+      "url": "https://leisurelinux.cv/",
+      "name": "LeisureLinux",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "publisher": {
+        "@id": "https://leisurelinux.cv/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://leisurelinux.cv/en/#webpage",
+      "url": "https://leisurelinux.cv/en/",
+      "name": "LeisureLinux · Self-hosting and private AI, delivered",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://leisurelinux.cv/#website"
+      },
+      "about": {
+        "@id": "https://leisurelinux.cv/#person"
+      },
+      "description": "Self-hosted infrastructure, enterprise DNS, mail security, and private AI for small and mid-sized businesses."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://leisurelinux.cv/#person",
+      "name": "LeisureLinux",
+      "url": "https://leisurelinux.cv/",
+      "email": "mailto:contact@freelamp.com",
+      "jobTitle": "Self-hosting and private AI consultant",
+      "knowsAbout": [
+        "Self-hosting",
+        "Proxmox",
+        "KVM",
+        "Docker",
+        "Kubernetes",
+        "Enterprise DNS",
+        "Unbound",
+        "Email security",
+        "SPF",
+        "DKIM",
+        "DMARC",
+        "Rspamd",
+        "Local LLM",
+        "Ollama",
+        "vLLM",
+        "RAG",
+        "AI agent",
+        "Linux hardening",
+        "eBPF",
+        "ITIL",
+        "WireGuard",
+        "WeChat mini program",
+        "POS",
+        "IoT"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Shanghai",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://github.com/LeisureLinux/",
+        "https://space.bilibili.com/517298151"
+      ],
+      "worksFor": {
+        "@id": "https://leisurelinux.cv/#service"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://leisurelinux.cv/#service",
+      "name": "LeisureLinux",
+      "url": "https://leisurelinux.cv/",
+      "email": "contact@freelamp.com",
+      "areaServed": "CN",
+      "founder": {
+        "@id": "https://leisurelinux.cv/#person"
+      },
+      "serviceType": [
+        "Self-hosted infrastructure",
+        "Enterprise DNS and ad blocking",
+        "Mail security",
+        "On-premises private AI",
+        "Linux hardening and observability",
+        "WeChat ecosystem SaaS"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://leisurelinux.cv/en/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What exactly do you do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Self-hosted infrastructure (Proxmox/KVM, backups, WireGuard), enterprise DNS with ad and malware blocking, self-hosted mail and anti-spam (SPF/DKIM/DMARC, Rspamd, DLP), private AI inside your network (Ollama/vLLM with knowledge-base Q&A and agents), Linux hardening and observability, and WeChat-ecosystem SaaS: e-commerce mini programs, POS, and IoT monitoring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AI have to run in the cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Models run on your own servers with Ollama or vLLM, so data never leaves your network. Sizing, deployment, permissions, and audit are part of the work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Small and mid-sized businesses, and teams with hard requirements around data boundaries, auditing, or compliance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are you based?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shanghai, on-site or remote. Twenty years working in English, comfortable with cross-border teams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get in touch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email contact@freelamp.com. I usually reply within two business days."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
   <link rel="alternate" hreflang="zh-CN" href="/">
   <link rel="alternate" hreflang="en" href="/en/">
 </head>
@@ -27,6 +192,7 @@
         <a href="#experience">Experience</a>
         <a href="#expertise">Expertise</a>
         <a href="#opensource">Open source</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="lang-switch" aria-label="Language">
@@ -241,6 +407,22 @@
           <a class="repo reveal" href="https://github.com/LeisureLinux/ebook-nginx-hardening" target="_blank" rel="noopener noreferrer"><h3><span>ebook-</span>nginx-hardening</h3><p>From reverse proxy to WAF, in practice.</p></a>
           <a class="repo reveal" href="https://github.com/LeisureLinux/adhole" target="_blank" rel="noopener noreferrer"><h3><span>adhole</span></h3><p>Lightweight DNS ad and malware blocking, built on Unbound.</p></a>
           <a class="repo reveal" href="https://github.com/LeisureLinux/unbound-dashboard" target="_blank" rel="noopener noreferrer"><h3><span>unbound-dashboard</span></h3><p>A small DNS dashboard in Go and SQLite.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" tabindex="-1">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-num">06 / FAQ</span>
+          <h2>Common questions</h2>
+        </div>
+        <div class="rows">
+          <div class="row reveal"><h3>What exactly do you do?</h3><p>Self-hosted infrastructure (Proxmox/KVM, backups, WireGuard), enterprise DNS with ad and malware blocking, self-hosted mail and anti-spam (SPF/DKIM/DMARC, Rspamd, DLP), private AI inside your network (Ollama/vLLM with knowledge-base Q&amp;A and agents), Linux hardening and observability, and WeChat-ecosystem SaaS: e-commerce mini programs, POS, and IoT monitoring.</p></div>
+          <div class="row reveal"><h3>Does AI have to run in the cloud?</h3><p>No. Models run on your own servers with Ollama or vLLM, so data never leaves your network. Sizing, deployment, permissions, and audit are part of the work.</p></div>
+          <div class="row reveal"><h3>Who do you work with?</h3><p>Small and mid-sized businesses, and teams with hard requirements around data boundaries, auditing, or compliance.</p></div>
+          <div class="row reveal"><h3>Where are you based?</h3><p>Shanghai, on-site or remote. Twenty years working in English, comfortable with cross-border teams.</p></div>
+          <div class="row reveal"><h3>How do I get in touch?</h3><p>Email contact@freelamp.com. I usually reply within two business days.</p></div>
         </div>
       </div>
     </section>

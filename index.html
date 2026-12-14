@@ -3,10 +3,175 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LeisureLinux — 自托管、私有化 AI 与企业内网安全方案伙伴">
+  <meta name="description" content="LeisureLinux — 自托管、私有化 AI 与企业内网安全方案伙伴。基于 Proxmox、Unbound、Ollama/vLLM，为中小企业提供可审计、数据不出内网的落地方案。">
+  <meta name="author" content="LeisureLinux">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#080b10">
   <title>LeisureLinux · 自托管与私有化 AI 方案伙伴</title>
+  <link rel="canonical" href="https://leisurelinux.cv/">
+  <link rel="alternate" hreflang="zh-CN" href="https://leisurelinux.cv/">
+  <link rel="alternate" hreflang="en" href="https://leisurelinux.cv/en/">
+  <link rel="alternate" hreflang="x-default" href="https://leisurelinux.cv/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="LeisureLinux">
+  <meta property="og:title" content="LeisureLinux · 自托管与私有化 AI 方案伙伴">
+  <meta property="og:description" content="30+ 年企业 IT 经验，为中小企业提供自托管基础设施、企业 DNS、邮件安全与内网私有化 AI 落地。">
+  <meta property="og:url" content="https://leisurelinux.cv/">
+  <meta property="og:image" content="https://leisurelinux.cv/og-zh.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LeisureLinux — 自托管 · 私有化 AI · 企业内网安全">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LeisureLinux · 自托管与私有化 AI 方案伙伴">
+  <meta name="twitter:description" content="30+ 年企业 IT 经验，为中小企业提供自托管基础设施、企业 DNS、邮件安全与内网私有化 AI 落地。">
+  <meta name="twitter:image" content="https://leisurelinux.cv/og-zh.png">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://leisurelinux.cv/#website",
+      "url": "https://leisurelinux.cv/",
+      "name": "LeisureLinux",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://leisurelinux.cv/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://leisurelinux.cv/#webpage",
+      "url": "https://leisurelinux.cv/",
+      "name": "LeisureLinux · 自托管与私有化 AI 方案伙伴",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://leisurelinux.cv/#website"
+      },
+      "about": {
+        "@id": "https://leisurelinux.cv/#person"
+      },
+      "description": "为中小企业提供自托管基础设施、企业 DNS、邮件安全与内网私有化 AI 落地。"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://leisurelinux.cv/#person",
+      "name": "LeisureLinux",
+      "url": "https://leisurelinux.cv/",
+      "email": "mailto:contact@freelamp.com",
+      "jobTitle": "自托管与私有化 AI 方案顾问",
+      "knowsAbout": [
+        "Self-hosting",
+        "Proxmox",
+        "KVM",
+        "Docker",
+        "Kubernetes",
+        "Enterprise DNS",
+        "Unbound",
+        "Email security",
+        "SPF",
+        "DKIM",
+        "DMARC",
+        "Rspamd",
+        "Local LLM",
+        "Ollama",
+        "vLLM",
+        "RAG",
+        "AI agent",
+        "Linux hardening",
+        "eBPF",
+        "ITIL",
+        "WireGuard",
+        "WeChat mini program",
+        "POS",
+        "IoT"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Shanghai",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://github.com/LeisureLinux/",
+        "https://space.bilibili.com/517298151"
+      ],
+      "worksFor": {
+        "@id": "https://leisurelinux.cv/#service"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://leisurelinux.cv/#service",
+      "name": "LeisureLinux",
+      "url": "https://leisurelinux.cv/",
+      "email": "contact@freelamp.com",
+      "areaServed": "CN",
+      "founder": {
+        "@id": "https://leisurelinux.cv/#person"
+      },
+      "serviceType": [
+        "Self-hosted infrastructure",
+        "Enterprise DNS and ad blocking",
+        "Mail security",
+        "On-premises private AI",
+        "Linux hardening and observability",
+        "WeChat ecosystem SaaS"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://leisurelinux.cv/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "你们具体做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "自托管基础设施（Proxmox/KVM、备份、WireGuard）、企业 DNS 与广告/恶意域名拦截、自建邮件与反垃圾（SPF/DKIM/DMARC、Rspamd、DLP）、内网私有化 AI（Ollama/vLLM + 知识库问答与 Agent）、Linux 安全加固与可观测，以及基于微信生态的电商小程序、POS 与 IoT 监控 SaaS。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 必须上云吗？数据能不出内网吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必上云。模型可以用 Ollama 或 vLLM 跑在你自己的服务器上，数据不出内网。我们负责算力评估、部署、权限与审计。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "你们服务什么样的客户？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "中小企业，以及对数据边界、审计或合规有硬性要求的团队。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在哪里提供服务？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "基地在上海，可现场也可远程。英文工作环境经验 20+ 年，可对接跨国团队。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么联系？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "直接写邮件到 contact@freelamp.com，一般两个工作日内回复。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -25,6 +190,7 @@
         <a href="#experience">经历</a>
         <a href="#expertise">能力</a>
         <a href="#opensource">开源</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">联系</a>
       </nav>
       <div class="lang-switch" aria-label="Language">
@@ -231,6 +397,22 @@
           <a class="repo reveal" href="https://github.com/LeisureLinux/ebook-nginx-hardening" target="_blank" rel="noopener noreferrer"><h3><span>ebook-</span>nginx-hardening</h3><p>从反向代理到 WAF 实战。</p></a>
           <a class="repo reveal" href="https://github.com/LeisureLinux/adhole" target="_blank" rel="noopener noreferrer"><h3><span>adhole</span></h3><p>基于 Unbound 的轻量级 DNS 广告与恶意域名拦截方案。</p></a>
           <a class="repo reveal" href="https://github.com/LeisureLinux/unbound-dashboard" target="_blank" rel="noopener noreferrer"><h3><span>unbound-dashboard</span></h3><p>Go + SQLite 的轻量 DNS 可视化看板。</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" tabindex="-1">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-num">06 / FAQ</span>
+          <h2>常见问题</h2>
+        </div>
+        <div class="rows">
+          <div class="row reveal"><h3>你们具体做什么？</h3><p>自托管基础设施（Proxmox/KVM、备份、WireGuard）、企业 DNS 与广告/恶意域名拦截、自建邮件与反垃圾（SPF/DKIM/DMARC、Rspamd、DLP）、内网私有化 AI（Ollama/vLLM + 知识库问答与 Agent）、Linux 安全加固与可观测，以及基于微信生态的电商小程序、POS 与 IoT 监控 SaaS。</p></div>
+          <div class="row reveal"><h3>AI 必须上云吗？数据能不出内网吗？</h3><p>不必上云。模型可以用 Ollama 或 vLLM 跑在你自己的服务器上，数据不出内网。我们负责算力评估、部署、权限与审计。</p></div>
+          <div class="row reveal"><h3>你们服务什么样的客户？</h3><p>中小企业，以及对数据边界、审计或合规有硬性要求的团队。</p></div>
+          <div class="row reveal"><h3>在哪里提供服务？</h3><p>基地在上海，可现场也可远程。英文工作环境经验 20+ 年，可对接跨国团队。</p></div>
+          <div class="row reveal"><h3>怎么联系？</h3><p>直接写邮件到 contact@freelamp.com，一般两个工作日内回复。</p></div>
         </div>
       </div>
     </section>
