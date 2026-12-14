@@ -17,6 +17,7 @@ LeisureLinux (乐思 Linux) is the consulting identity of a solution provider wi
 
 - [中文主页](https://leisurelinux.cv/): 服务介绍、经历、能力、开源项目与联系方式
 - [English homepage](https://leisurelinux.cv/en/): solutions, experience, expertise, open source, and contact
+- [Technical blog](https://freelamp.com/): writing by the same author (Chinese)
 
 ## Open source
 
@@ -29,4 +30,9 @@ LeisureLinux (乐思 Linux) is the consulting identity of a solution provider wi
 
 ## Contact
 
-Email contact@freelamp.com. Replies usually within two business days. Based in Shanghai; available on-site or remote.
+- Email: contact@freelamp.com (replies usually within two business days)
+- WeChat ID: LeisureLinux-Editor (Chinese-language enquiries)
+- Telegram: @LeisureLinux — https://t.me/LeisureLinux
+- Technical blog: https://freelamp.com/
+
+Based in Shanghai; available on-site or remote.

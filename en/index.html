@@ -99,7 +99,8 @@
       },
       "sameAs": [
         "https://github.com/LeisureLinux/",
-        "https://space.bilibili.com/517298151"
+        "https://space.bilibili.com/517298151",
+        "https://t.me/LeisureLinux"
       ],
       "worksFor": {
         "@id": "https://leisurelinux.cv/#service"
@@ -453,6 +454,15 @@
     <a class="bilibili" href="https://space.bilibili.com/517298151" target="_blank" rel="noopener noreferrer" aria-label="Bilibili: LeisureLinux">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.223 1.574a2.4 2.4 0 0 1 0 3.395L16.19 6.998h1.81A4 4 0 0 1 22 11v7a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4h1.81L5.777 4.97a2.4 2.4 0 0 1 3.395-3.396L12.001 4.4l2.829-2.826a2.4 2.4 0 0 1 3.393 0zM6 8.998a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2H6zm2.5 3a1.5 1.5 0 0 1 1.5 1.5v2a1.5 1.5 0 0 1-3 0v-2a1.5 1.5 0 0 1 1.5-1.5zm7 0a1.5 1.5 0 0 1 1.5 1.5v2a1.5 1.5 0 0 1-3 0v-2a1.5 1.5 0 0 1 1.5-1.5z"/></svg>
     </a>
+    <button type="button" class="im telegram" popovertarget="im-tip" aria-label="Telegram ID: @LeisureLinux">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    </button>
+  </div>
+
+  <div id="im-tip" popover class="fab-tip">
+    <span class="fab-tip-k">Telegram ID</span>
+    <a class="fab-tip-id" href="https://t.me/LeisureLinux" target="_blank" rel="noopener noreferrer">@LeisureLinux</a>
+    <span class="fab-tip-hint">Opens the chat at t.me/LeisureLinux</span>
   </div>
 
   <script type="module">
@@ -497,6 +507,21 @@
         }
       }, { rootMargin: '-50% 0px -50% 0px', threshold: 0 });
       document.querySelectorAll('main section[id]').forEach((section) => observer.observe(section));
+    }
+
+    // IM icon: fallback for browsers without the Popover API.
+    const imBtn = document.querySelector('.social-fab .im');
+    const imTip = document.getElementById('im-tip');
+    if (imBtn && imTip && !('showPopover' in HTMLElement.prototype)) {
+      imBtn.addEventListener('click', () => {
+        imTip.classList.add('is-open');
+        setTimeout(() => imTip.classList.remove('is-open'), 6000);
+      });
+      document.addEventListener('click', (e) => {
+        if (!imTip.contains(e.target) && !imBtn.contains(e.target)) {
+          imTip.classList.remove('is-open');
+        }
+      });
     }
 
     // Thin top progress indicator.

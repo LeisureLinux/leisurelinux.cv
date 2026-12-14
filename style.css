@@ -482,11 +482,12 @@
       display: flex;
       gap: 10px;
     }
-    .social-fab a {
+    .social-fab > a, .social-fab > button {
       display: grid;
       place-items: center;
       inline-size: 42px;
       block-size: 42px;
+      padding: 0;
       border: 1px solid var(--line);
       border-radius: 50%;
       background: rgba(13, 18, 25, 0.88);
@@ -494,19 +495,96 @@
       -webkit-backdrop-filter: blur(8px);
       color: var(--text);
       opacity: 0.8;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
       transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
     }
-    .social-fab a:hover, .social-fab a:focus-visible {
+    .social-fab > a:hover, .social-fab > a:focus-visible,
+    .social-fab > button:hover, .social-fab > button:focus-visible {
       opacity: 1;
       transform: translateY(-3px);
       border-color: rgba(74, 222, 128, 0.6);
     }
     .social-fab svg { inline-size: 21px; block-size: 21px; fill: currentColor; }
-    .social-fab a.bilibili { border-color: rgba(0, 174, 236, 0.45); }
-    .social-fab a.bilibili:hover, .social-fab a.bilibili:focus-visible {
-      border-color: #00aeef;
+
+    /* brand colours */
+    .social-fab .bilibili { border-color: rgba(0, 174, 236, 0.45); }
+    .social-fab .bilibili:hover, .social-fab .bilibili:focus-visible { border-color: #00aeef; }
+    .social-fab .bilibili svg { fill: #00aeef; }
+
+    .social-fab .wechat { border-color: rgba(7, 193, 96, 0.45); }
+    .social-fab .wechat:hover, .social-fab .wechat:focus-visible { border-color: #07c160; }
+    .social-fab .wechat svg { fill: #07c160; }
+
+    .social-fab .telegram { border-color: rgba(38, 165, 228, 0.45); }
+    .social-fab .telegram:hover, .social-fab .telegram:focus-visible { border-color: #26a5e4; }
+    .social-fab .telegram svg { fill: #26a5e4; }
+
+    /* IM detail popover, anchored above the icon row */
+    .fab-tip {
+      position: fixed;
+      inset: auto;
+      inset-block-end: 78px;
+      inset-inline-start: 20px;
+      margin: 0;
+      display: none;
+      inline-size: max-content;
+      max-inline-size: min(92vw, 320px);
+      padding: 12px 16px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(13, 18, 25, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      color: var(--text);
+      font-size: 0.88rem;
+      line-height: 1.6;
     }
-    .social-fab a.bilibili svg { fill: #00aeef; }
+    .fab-tip:popover-open,
+    .fab-tip.is-open { display: block; }
+    .fab-tip-k {
+      display: block;
+      color: var(--muted);
+      font: 600 0.7rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .fab-tip code, .fab-tip .fab-tip-id {
+      display: block;
+      margin-block-start: 3px;
+      color: var(--accent);
+      font: 650 0.95rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      overflow-wrap: anywhere;
+      text-decoration: none;
+    }
+    .fab-tip a.fab-tip-id:hover { color: #9ae6b4; text-decoration: underline; text-underline-offset: 3px; }
+    .fab-tip-hint {
+      display: block;
+      margin-block-start: 6px;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    /* secondary contact link (blog) */
+    .contact-extra {
+      margin-block-start: 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .contact-extra a {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .contact-extra a:hover { color: #9ccbff; }
+    footer.site a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    footer.site a:hover { color: var(--accent); }
 
     /* ---------- language switcher ---------- */
     .lang-switch { display: inline-flex; align-items: center; gap: 2px; }
@@ -552,5 +630,6 @@
       .nav-links a { padding-inline: 9px; font-size: 0.84rem; }
       .brand span:last-child { display: none; }
       .social-fab { inset-inline-start: 14px; inset-block-end: 14px; }
+      .fab-tip { inset-inline-start: 14px; inset-block-end: 70px; }
       .lang-switch a { padding-inline: 7px; font-size: 0.72rem; }
     }
